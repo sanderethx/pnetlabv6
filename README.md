@@ -29,7 +29,7 @@ curl -fsSL https://raw.githubusercontent.com/sanderethx/pnetlabv6/refs/heads/mai
 
 - 💎 Realize a instalação do ISHARE2 executando o comando abaixo:
 ```linux
-wget -O /usr/sbin/ishare2 https://raw.githubusercontent.com/ishare2-org/ishare2-cli/main/ishare2 && chmod +x /usr/sbin/ishare2 && ishare2
+wget -qO- https://ishare2.sh/install | sh
 ```
 
 ## 🚀 Correção do Arquivo CISCOIOUKeygen.py<a id="CiscoIOU"></a>
